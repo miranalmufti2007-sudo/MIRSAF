@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b10">
+<title>MIRSAF | Blockchain Lab</title>
+<style>
+:root{--bg:#090b10;--panel:#111722;--panel2:#151e2b;--line:#263244;--gold:#e8bf70;--gold2:#f7dfa6;--text:#f4f6fb;--muted:#98a5b7;--green:#71d6a0;--red:#ff8585;--blue:#8db9ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 78% -10%,#382b193d,transparent 34%),var(--bg);color:var(--text);font:14px/1.5 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial}button,input,select{font:inherit}button{cursor:pointer}.shell{display:grid;grid-template-columns:248px 1fr;min-height:100vh}.side{background:#0d1118;border-right:1px solid var(--line);padding:24px 16px;position:sticky;top:0;height:100vh}.brand{display:flex;align-items:center;gap:11px;padding:0 10px 28px;font-weight:900;letter-spacing:.15em}.mark{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#171107;background:linear-gradient(145deg,#fff1bc,#bd8434);border:2px solid #f5d994;font-weight:950;box-shadow:0 0 22px #d8a84a30}.navlabel{color:#657286;font-size:10px;letter-spacing:.17em;font-weight:850;padding:14px 12px 7px}.nav button{width:100%;text-align:left;background:transparent;border:0;color:#aeb9c8;padding:11px 12px;border-radius:9px;margin:2px 0}.nav button.active,.nav button:hover{background:#1a2230;color:var(--gold2)}.nav button span{display:inline-block;width:26px;color:var(--gold)}.sidebottom{position:absolute;bottom:20px;left:16px;right:16px}.networkpill{border:1px solid #8c6b353e;background:#e8bf700d;padding:12px;border-radius:11px;color:#d9c69f;font-size:11px}.dot{display:inline-block;width:7px;height:7px;background:var(--green);border-radius:50%;margin-right:7px;box-shadow:0 0 9px #71d6a0}.main{min-width:0}.top{height:72px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;background:#090b10c9;position:sticky;top:0;z-index:3;backdrop-filter:blur(12px)}.crumb{color:var(--muted);font-size:12px}.topright{display:flex;align-items:center;gap:12px}.demo{font-size:10px;letter-spacing:.1em;color:var(--gold);border:1px solid #98743b66;border-radius:30px;padding:6px 10px}.walletselect{background:#151d29;border:1px solid var(--line);color:var(--text);padding:9px 12px;border-radius:9px;max-width:220px}.content{max-width:1450px;margin:auto;padding:30px}.page{display:none}.page.active{display:block}.heading{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}.eyebrow{font-size:10px;letter-spacing:.18em;color:var(--gold);font-weight:850;text-transform:uppercase}.heading h1{font-size:29px;letter-spacing:-.04em;margin:5px 0}.sub{color:var(--muted);margin:0}.btn{border:0;border-radius:9px;padding:10px 15px;background:linear-gradient(135deg,#f2d58f,#bd873b);color:#1a1409;font-weight:850}.btn.secondary{background:#192231;border:1px solid var(--line);color:#e6ebf4}.btn.danger{background:#2b171b;border:1px solid #63313a;color:#ffb2b2}.btn:disabled{opacity:.45;cursor:not-allowed}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:17px}.card{background:linear-gradient(145deg,#151d29,#10151e);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0}.klabel{font-size:11px;color:var(--muted)}.kvalue{font-size:25px;font-weight:850;letter-spacing:-.04em;margin:6px 0 2px;overflow-wrap:anywhere}.hint{font-size:10px;color:#738197}.layout2{display:grid;grid-template-columns:1.15fr .85fr;gap:15px}.cardtitle{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.cardtitle h3{margin:0;font-size:15px}.linkbtn{border:0;background:transparent;color:var(--gold);font-size:11px}.rows{display:flex;flex-direction:column}.item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #ffffff0c}.item:last-child{border:0}.item b{font-size:12px}.item small{display:block;color:var(--muted);font-size:10px;overflow-wrap:anywhere}.tag{font-size:10px;border:1px solid #71d6a044;color:var(--green);background:#71d6a012;border-radius:30px;padding:4px 8px;white-space:nowrap}.tag.gold{color:var(--gold);border-color:#e8bf7044;background:#e8bf7010}.tag.red{color:var(--red);border-color:#ff858544}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}.field label{font-size:11px;color:var(--muted)}.field input,.field select{width:100%;background:#0b1018;border:1px solid #2b3749;border-radius:8px;padding:11px;color:var(--text);outline:none}.field input:focus{border-color:#c99b4f}.full{grid-column:1/-1}.address{font:11px ui-monospace,monospace;color:#c6d0df;overflow-wrap:anywhere}.empty{color:var(--muted);font-size:12px;text-align:center;padding:28px 10px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:650px}th{text-align:left;color:#8190a5;font-size:10px;letter-spacing:.1em;font-weight:700;padding:11px;border-bottom:1px solid var(--line)}td{padding:13px 11px;border-bottom:1px solid #ffffff0b;font-size:11px}td code{color:#c6d2e2;font-size:10px}.progress{height:7px;background:#273244;border-radius:20px;overflow:hidden;margin:12px 0}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#ae772e,#f1d58f);transition:width .15s}.console{font:11px/1.8 ui-monospace,monospace;background:#080c12;border:1px solid var(--line);border-radius:10px;padding:13px;color:#b7c4d5;max-height:190px;overflow:auto}.console .goldtxt{color:var(--gold)}.notice{margin-top:17px;padding:13px 15px;border:1px solid #8e6b344f;background:#e8bf700b;color:#c8c0b1;border-radius:10px;font-size:11px}.notice strong{color:var(--gold2)}.toast{position:fixed;bottom:20px;right:22px;background:#202a38;border:1px solid #40506a;color:white;padding:12px 16px;border-radius:10px;box-shadow:0 10px 35px #0008;opacity:0;transform:translateY(10px);transition:.2s;pointer-events:none;z-index:9}.toast.show{opacity:1;transform:none}.mobilebrand{display:none}
+@media(max-width:900px){.shell{grid-template-columns:1fr}.side{position:static;height:auto;padding:12px 15px;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:0 5px 10px}.nav{display:flex;overflow:auto;gap:4px}.navlabel,.sidebottom{display:none}.nav button{white-space:nowrap;width:auto;padding:9px}.nav button span{width:auto;margin-right:5px}.top{padding:0 16px}.content{padding:22px 16px}.cards{grid-template-columns:repeat(2,1fr)}.layout2{grid-template-columns:1fr}}
+@media(max-width:520px){.heading{align-items:start;flex-direction:column}.heading h1{font-size:25px}.cards{gap:9px}.card{padding:14px}.kvalue{font-size:21px}.topright{gap:6px}.walletselect{max-width:145px}.demo{display:none}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="side">
+ <div class="brand"><div class="mark">MS</div><div>MIRSAF</div></div>
+ <div class="navlabel">WORKSPACE</div>
+ <nav class="nav">
+  <button class="active" data-page="overview"><span>◈</span>Overview</button>
+  <button data-page="wallet"><span>▣</span>Wallet</button>
+  <button data-page="send"><span>↗</span>Send MIRSAF</button>
+  <button data-page="mining"><span>⚒</span>Mining</button>
+  <button data-page="explorer"><span>▤</span>Block explorer</button>
+  <button data-page="network"><span>⌘</span>Network</button>
+ </nav>
+ <div class="sidebottom"><div class="networkpill"><span class="dot"></span>Local demo node<br><span style="padding-left:15px;color:#8c9aab">This browser only · not public</span></div></div>
+</aside>
+<main class="main">
+ <header class="top"><div class="crumb">MIRSAF / <b id="crumb">Overview</b></div><div class="topright"><span class="demo">SIMULATION · NO REAL VALUE</span><select class="walletselect" id="walletPicker" aria-label="Current wallet"></select></div></header>
+ <div class="content">
+  <section class="page active" id="page-overview">
+   <div class="heading"><div><div class="eyebrow">Independent chain laboratory</div><h1>Network overview</h1><p class="sub">Your local MIRSAF blockchain simulation.</p></div><button class="btn" onclick="go('mining')">Start mining →</button></div>
+   <div class="cards">
+    <div class="card"><div class="klabel">Current balance</div><div class="kvalue" id="ovBalance">0 MIRSAF</div><div class="hint">Selected demo wallet</div></div>
+    <div class="card"><div class="klabel">Block height</div><div class="kvalue" id="ovHeight">0</div><div class="hint">Including genesis block</div></div>
+    <div class="card"><div class="klabel">Pending transactions</div><div class="kvalue" id="ovPending">0</div><div class="hint">Waiting to be mined</div></div>
+    <div class="card"><div class="klabel">Mining reward</div><div class="kvalue">50 MIR</div><div class="hint">Demo setting · fixed for now</div></div>
+   </div>
+   <div class="layout2">
+    <div class="card"><div class="cardtitle"><h3>Recent blocks</h3><button class="linkbtn" onclick="go('explorer')">View explorer ↗</button></div><div id="recentBlocks" class="rows"></div></div>
+    <div class="card"><div class="cardtitle"><h3>Chain health</h3><span class="tag" id="healthTag">Checking</span></div><div class="item"><span class="muted">Hash algorithm</span><b>SHA-256</b></div><div class="item"><span class="muted">Consensus demo</span><b>Proof of Work</b></div><div class="item"><span class="muted">Difficulty</span><b id="difficultyLabel">3 leading zeros</b></div><div class="item"><span class="muted">Validation</span><b id="validationLabel">—</b></div><button class="btn secondary" style="width:100%;margin-top:14px" onclick="verifyChain()">Verify entire chain</button></div>
+   </div>
+  </section>
+  <section class="page" id="page-wallet">
+   <div class="heading"><div><div class="eyebrow">Your keys, your demo wallet</div><h1>Wallet</h1><p class="sub">Create local demo addresses and inspect their balances.</p></div><button class="btn" onclick="createWallet()">＋ New wallet</button></div>
+   <div class="layout2">
+    <div class="card"><div class="cardtitle"><h3>Selected wallet</h3><span class="tag gold">Local demo</span></div><div class="klabel">Wallet address</div><p class="address" id="walletAddress">—</p><button class="btn secondary" onclick="copyAddress()">Copy address</button><div style="height:20px"></div><div class="klabel">Available balance</div><div class="kvalue" id="walletBalance">0 MIRSAF</div><div class="hint">Balances update when blocks are mined.</div></div>
+    <div class="card"><div class="cardtitle"><h3>Wallet list</h3><span class="muted" id="walletCount">0 wallets</span></div><div id="walletList" class="rows"></div></div>
+   </div>
+   <div class="notice"><strong>Safety:</strong> These are demo identities, not real cryptocurrency wallets. No private keys or recovery phrases are created. Never use this prototype to store funds.</div>
+  </section>
+  <section class="page" id="page-send">
+   <div class="heading"><div><div class="eyebrow">Peer-to-peer transfer demo</div><h1>Send MIRSAF</h1><p class="sub">Queue a transfer. It only settles after a demo block is mined.</p></div></div>
+   <div class="layout2">
+    <div class="card"><h3>New transaction</h3><div class="field"><label>From</label><select id="fromWallet"></select></div><div class="field"><label>Recipient demo address</label><input id="recipient" placeholder="Paste a MIRSAF demo address"></div><div class="field"><label>Amount (MIRSAF)</label><input id="amount" type="number" min="1" step="1" placeholder="e.g. 10"></div><button class="btn" onclick="queueTransaction()">Queue transaction</button><p class="hint">You can send only from wallets created in this browser demo.</p></div>
+    <div class="card"><div class="cardtitle"><h3>Pending transactions</h3><span class="tag gold" id="pendingTag">0 queued</span></div><div id="pendingList" class="rows"></div><button class="btn secondary" style="width:100%;margin-top:12px" onclick="go('mining')">Go to mining →</button></div>
+   </div>
+   <div class="notice"><strong>Demo limitation:</strong> Transactions are not digitally signed and are not secure against browser tampering. This is a learning simulator, not a payment system.</div>
+  </section>
+  <section class="page" id="page-mining">
+   <div class="heading"><div><div class="eyebrow">Proof of Work laboratory</div><h1>Mining dashboard</h1><p class="sub">Mine the next block in this browser's local chain.</p></div><span class="tag gold">Difficulty <span id="mineDiff">3</span></span></div>
+   <div class="layout2">
+    <div class="card"><div class="cardtitle"><h3>Mining controls</h3><span class="tag" id="mineStatus">Ready</span></div><div class="field"><label>Miner wallet</label><select id="minerWallet"></select></div><div class="item"><span class="muted">Block reward</span><b>50 MIRSAF</b></div><div class="item"><span class="muted">Transactions to include</span><b id="mineTxCount">0</b></div><div class="progress"><span id="mineProgress"></span></div><div class="hint" id="mineMessage">Ready to search for a valid proof-of-work hash.</div><button class="btn" style="width:100%;margin-top:16px" id="mineButton" onclick="mineBlock()">⚒ Mine next block</button></div>
+    <div class="card"><h3>Mining console</h3><div class="console" id="console"><span class="goldtxt">MIRSAF miner initialized.</span><br>Waiting for your command…</div><div class="item"><span class="muted">Latest nonce</span><b id="nonceValue">—</b></div><div class="item"><span class="muted">Latest block hash</span><b id="hashValue" style="font-size:10px">—</b></div></div>
+   </div>
+  </section>
+  <section class="page" id="page-explorer">
+   <div class="heading"><div><div class="eyebrow">Transparent ledger</div><h1>Block explorer</h1><p class="sub">Inspect every block stored in this local demo.</p></div><button class="btn secondary" onclick="exportChain()">↓ Export JSON</button></div>
+   <div class="card"><div class="cardtitle"><h3>Blocks</h3><span class="muted" id="blockCount">0 blocks</span></div><div class="tablewrap"><table><thead><tr><th>HEIGHT</th><th>HASH</th><th>PREVIOUS HASH</th><th>TRANSACTIONS</th><th>NONCE</th></tr></thead><tbody id="blockTable"></tbody></table></div></div>
+   <div style="height:15px"></div><div class="card"><div class="cardtitle"><h3>Transaction history</h3><span class="muted" id="txCount">0 transactions</span></div><div class="tablewrap"><table><thead><tr><th>TYPE</th><th>FROM</th><th>TO</th><th>AMOUNT</th><th>BLOCK</th></tr></thead><tbody id="txTable"></tbody></table></div></div>
+  </section>
+  <section class="page" id="page-network">
+   <div class="heading"><div><div class="eyebrow">Node diagnostics</div><h1>Network status</h1><p class="sub">This prototype runs one simulated node in your browser.</p></div><span class="tag gold">Single local node</span></div>
+   <div class="cards"><div class="card"><div class="klabel">Connected nodes</div><div class="kvalue">1</div><div class="hint">This browser tab</div></div><div class="card"><div class="klabel">Chain height</div><div class="kvalue" id="netHeight">1</div><div class="hint">Local blocks</div></div><div class="card"><div class="klabel">Queued transfers</div><div class="kvalue" id="netPending">0</div><div class="hint">Unconfirmed demo transactions</div></div><div class="card"><div class="klabel">Storage</div><div class="kvalue">Browser</div><div class="hint">Saved on this device</div></div></div>
+   <div class="card"><h3>Protocol configuration</h3><div class="item"><span class="muted">Network name</span><b>MIRSAF Local Lab</b></div><div class="item"><span class="muted">Hash function</span><b>SHA-256</b></div><div class="item"><span class="muted">Consensus demonstration</span><b>Proof of Work</b></div><div class="item"><span class="muted">Mining difficulty</span><b>3 leading hexadecimal zeros</b></div><div class="item"><span class="muted">Block reward</span><b>50 MIRSAF</b></div><div class="item"><span class="muted">Peer-to-peer transport</span><b>Not implemented</b></div><div class="item"><span class="muted">Cryptographic signatures</span><b>Not implemented</b></div><div class="item"><span class="muted">Public launch</span><b>Not launched</b></div><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="btn secondary" onclick="exportChain()">Export chain data</button><button class="btn danger" onclick="resetDemo()">Reset demo data</button></div></div>
+  </section>
+  <div class="notice"><strong>Important — educational prototype only.</strong> MIRSAF is not a launched cryptocurrency. This browser app has one local chain, demo wallets, no private-key signing, no peer-to-peer consensus, no independent nodes and no real monetary value. Do not deposit money, advertise it as an investment, or use it for real payments. A secure public blockchain requires independent protocol engineering, testing and professional security review.</div>
+ </div>
+</main>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const KEY='mirsaf_demo_chain_v1', DIFFICULTY=3, REWARD=50;
+let state;
+const $=id=>document.getElementById(id);
+function randHex(n=20){const a=new Uint8Array(n);crypto.getRandomValues(a);return [...a].map(x=>x.toString(16).padStart(2,'0')).join('')}
+function addr(){return 'MIR'+randHex(18).toUpperCase()}
+function initial(){const w={address:addr(),label:'My first wallet'};const g={index:0,timestamp:Date.now(),transactions:[],previousHash:'0',nonce:0,hash:'GENESIS-MIRSAF'};return {wallets:[w],current:w.address,chain:[g],pending:[]}}
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.wallets&&s.chain&&s.pending)return s}catch(e){}return initial()}
+function save(){localStorage.setItem(KEY,JSON.stringify(state))}
+async function sha(s){const b=new TextEncoder().encode(s);const h=await crypto.subtle.digest('SHA-256',b);return [...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+function blockPayload(b){return JSON.stringify({index:b.index,timestamp:b.timestamp,transactions:b.transactions,previousHash:b.previousHash,nonce:b.nonce})}
+function balance(a){let n=0;for(const b of state.chain)for(const t of b.transactions){if(t.type==='reward'&&t.to===a)n+=t.amount;if(t.type==='transfer'){if(t.from===a)n-=t.amount;if(t.to===a)n+=t.amount}}return n}
+function pendingOut(a){return state.pending.filter(t=>t.from===a).reduce((s,t)=>s+t.amount,0)}
+function short(s){return s.length>19?s.slice(0,10)+'…'+s.slice(-6):s}
+function fmtTime(t){return new Date(t).toLocaleString()}
+function toast(s){$('toast').textContent=s;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2400)}
+function current(){return state.wallets.find(w=>w.address===state.current)||state.wallets[0]}
+function go(page){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+page));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));$('crumb').textContent=page[0].toUpperCase()+page.slice(1);render()}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.page)));
+function fillSelect(el,selected){el.innerHTML=state.wallets.map(w=>`<option value="${w.address}">${w.label} · ${short(w.address)}</option>`).join('');if(selected)el.value=selected}
+function render(){
+ const w=current();$('walletPicker').innerHTML=state.wallets.map(x=>`<option value="${x.address}">${x.label} · ${short(x.address)}</option>`).join('');$('walletPicker').value=w.address;
+ $('ovBalance').textContent=balance(w.address)+' MIRSAF';$('ovHeight').textContent=state.chain.length-1;$('ovPending').textContent=state.pending.length;
+ $('walletAddress').textContent=w.address;$('walletBalance').textContent=balance(w.address)+' MIRSAF';$('walletCount').textContent=state.wallets.length+' wallets';
+ $('walletList').innerHTML=state.wallets.map(x=>`<div class="item"><div><b>${x.label}</b><small>${short(x.address)}</small></div><div style="text-align:right"><b>${balance(x.address)} MIR</b><br><button class="linkbtn" onclick="selectWallet('${x.address}')">Select</button></div></div>`).join('');
+ fillSelect($('fromWallet'),w.address);fillSelect($('minerWallet'),w.address);
+ $('pendingTag').textContent=state.pending.length+' queued';$('mineTxCount').textContent=state.pending.length;$('pendingList').innerHTML=state.pending.length?state.pending.map(t=>`<div class="item"><div><b>${t.amount} MIR</b><small>${short(t.from)} → ${short(t.to)}</small></div><span class="tag gold">Pending</span></div>`).join(''):'<div class="empty">No pending transactions.</div>';
+ $('recentBlocks').innerHTML=[...state.chain].reverse().slice(0,5).map(b=>`<div class="item"><div><b>Block #${b.index}</b><small>${short(b.hash)} · ${fmtTime(b.timestamp)}</small></div><span class="tag">${b.transactions.length} tx</span></div>`).join('');
+ $('blockTable').innerHTML=[...state.chain].reverse().map(b=>`<tr><td>#${b.index}</td><td><code>${short(b.hash)}</code></td><td><code>${short(b.previousHash)}</code></td><td>${b.transactions.length}</td><td>${b.nonce}</td></tr>`).join('');
+ const txs=[];state.chain.forEach(b=>b.transactions.forEach(t=>txs.push({...t,block:b.index})));
+ $('txTable').innerHTML=txs.length?[...txs].reverse().map(t=>`<tr><td>${t.type==='reward'?'Mining reward':'Transfer'}</td><td><code>${short(t.from)}</code></td><td><code>${short(t.to)}</code></td><td>${t.amount} MIR</td><td>#${t.block}</td></tr>`).join(''):'<tr><td colspan="5" class="empty">No transactions mined yet.</td></tr>';
+ $('blockCount').textContent=state.chain.length+' blocks';$('txCount').textContent=txs.length+' transactions';$('netHeight').textContent=state.chain.length-1;$('netPending').textContent=state.pending.length;
+ $('healthTag').textContent='Local chain';$('validationLabel').textContent='Run verification';$('difficultyLabel').textContent=DIFFICULTY+' leading zeros';$('mineDiff').textContent=DIFFICULTY;
+}
+function selectWallet(a){state.current=a;save();render();toast('Selected wallet')}
+$('walletPicker').addEventListener('change',e=>{state.current=e.target.value;save();render()});
+function createWallet(){const w={address:addr(),label:'Wallet '+(state.wallets.length+1)};state.wallets.push(w);state.current=w.address;save();render();toast('New demo wallet created')}
+async function copyAddress(){try{await navigator.clipboard.writeText(current().address);toast('Address copied')}catch(e){toast('Copy not available in this browser')}}
+function queueTransaction(){const from=$('fromWallet').value,to=$('recipient').value.trim().toUpperCase(),amount=Number($('amount').value);if(!state.wallets.some(w=>w.address===to)){toast('Recipient must be a wallet created in this demo');return}if(from===to){toast('Choose a different recipient');return}if(!Number.isSafeInteger(amount)||amount<=0){toast('Enter a positive whole-number amount');return}if(balance(from)-pendingOut(from)<amount){toast('Insufficient demo balance');return}state.pending.push({type:'transfer',from,to,amount});save();$('recipient').value='';$('amount').value='';render();toast('Transfer queued for mining')}
+function log(s){const c=$('console');c.innerHTML+=`<br>${s}`;c.scrollTop=c.scrollHeight}
+async function mineBlock(){const button=$('mineButton');if(!window.crypto?.subtle){toast('Secure browser context required (use localhost or HTTPS)');return}if(!state.pending.length){toast('Queue a transfer first, or mine an empty block')}const miner=$('minerWallet').value;button.disabled=true;$('mineStatus').textContent='Mining…';$('mineProgress').style.width='3%';$('mineMessage').textContent='Searching for a SHA-256 hash with the required prefix…';$('console').innerHTML='<span class="goldtxt">Mining started.</span>';const txs=[{type:'reward',from:'NETWORK',to:miner,amount:REWARD},...state.pending.map(t=>({...t}))];const b={index:state.chain.length,timestamp:Date.now(),transactions:txs,previousHash:state.chain[state.chain.length-1].hash,nonce:0,hash:''};let found=false;const target='0'.repeat(DIFFICULTY);let tries=0;while(!found){b.hash=await sha(blockPayload(b));tries++;if(b.hash.startsWith(target)){found=true;break}b.nonce++;if(tries%300===0){$('mineProgress').style.width=Math.min(95,tries/100)+'%';$('nonceValue').textContent=b.nonce;await new Promise(r=>setTimeout(r,0))}if(tries>1500000){break}}
+ if(found){state.chain.push(b);state.pending=[];save();$('mineProgress').style.width='100%';$('nonceValue').textContent=b.nonce;$('hashValue').textContent=b.hash;log(`<span class="goldtxt">✓ Block #${b.index} mined</span> after ${tries.toLocaleString()} attempts.`);log('Hash: '+b.hash);log('Reward credited: 50 MIRSAF');$('mineStatus').textContent='Block found';$('mineMessage').textContent='Success! The new block was added to this local demo chain.';toast('Block mined! 50 MIRSAF demo reward')}else{log('Search limit reached. Try again.');$('mineStatus').textContent='Stopped'}button.disabled=false;render()}
+async function verifyChain(){const label=$('validationLabel');label.textContent='Checking…';let ok=true;for(let i=1;i<state.chain.length;i++){const b=state.chain[i],prev=state.chain[i-1];const actual=await sha(blockPayload(b));if(actual!==b.hash||b.previousHash!==prev.hash||!b.hash.startsWith('0'.repeat(DIFFICULTY))){ok=false;break}}label.textContent=ok?'Valid (local)':'Invalid';$('healthTag').textContent=ok?'Valid':'Invalid';$('healthTag').className=ok?'tag':'tag red';toast(ok?'Local chain checks passed':'Chain verification failed')}
+function exportChain(){const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='mirsaf-demo-chain.json';a.click();URL.revokeObjectURL(url);toast('Chain data exported')}
+function resetDemo(){if(!confirm('Reset all MIRSAF demo wallets, blocks and transactions on this browser?'))return;state=initial();save();render();toast('Demo reset')}
+state=load();if(!state.chain.length)state=initial();save();render();
+</script>
+</body></html>
